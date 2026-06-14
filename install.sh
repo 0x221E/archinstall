@@ -45,7 +45,7 @@ pacman -S --noconfirm base-devel opendoas
 echo "permit setenv {PATH=/usr/local/bin:/usr/local/sbin:/usr/bin:/usr/sbin} :wheel" > /etc/doas.conf
 
 pacman -S --noconfirm networkmanager alsa-utils bluez bluez-utils nvidia-open nvidia-utils pavucontrol pipewire pipewire-alsa pipewire-pulse polkit-gnome usbutils sof-firmware 
-pacman -S --noconfirm alacritty firefox eog flameshot keepassxc ly zip unzip ttf-jetbrains-mono sway
+pacman -S --noconfirm alacritty eog flameshot keepassxc ly zip unzip ttf-jetbrains-mono sway
 pacman -S --noconfirm intel-ucode ufw opensnitch firejail nemo nemo-terminal swaync
 
 pacman -S --noconfirm cmake cloc vim emacs cups docker docker-compose efibootmgr gdb ghidra ghostscript git git-lfs man-db man-pages mkcert nasm net-tools openssh qemu-base qemu-full dnsmasq dmidecode rustup valgrind virt-manager virt-viewer wireplumber wireguard-tools wireshark-qt wmenu wofi xdg-desktop-portal-gtk xdg-desktop-portal-wlr xdg-desktop-portal-hyprland xorg-xwayland pyright clang iproute2
