@@ -41,7 +41,9 @@ hwclock --systohc
 echo "x221e" >> /etc/hostname
 echo "KEYMAP=trq" >> /etc/vconsole.conf
 
-pacman -S --noconfirm base-devel doas
+pacman -S --noconfirm base-devel opendoas
+echo "permit setenv {PATH=/usr/local/bin:/usr/local/sbin:/usr/bin:/usr/sbin} :wheel" > /etc/doas.conf
+
 pacman -S --noconfirm networkmanager alsa-utils bluez bluez-utils nvidia-open nvidia-utils pavucontrol pipewire pipewire-alsa pipewire-pulse polkit-gnome usbutils sof-firmware 
 pacman -S --noconfirm alacritty firefox eog flameshot keepassxc ly zip unzip ttf-jetbrains-mono sway
 pacman -S --noconfirm intel-ucode ufw opensnitch firejail nemo nemo-terminal swaync
